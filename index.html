@@ -16,18 +16,64 @@
 
 <body>
 
-    <div class="nav" id="top">
-
-        <img src="./Assets/images/saylani (2).png" alt="SMIT LOGO">
-
-        <a href="#fathers">Fathers</a>
-        <a href="#heroes">Heroes</a>
-        <a href="#provinces" class="gallery">Provinces</a>
-        <a href="#author">Author</a>
-    </div>
+    
+    <div class="container">
+    
+      <ul>
+        <li class="active"><a href="">Home</a></li>
+        <li>
+          <a href="#provinces">Provinces</a>
+          <div class="submenu-1">
+            <ul>
+              <li><a href="#punjab">Punjab</a></li>
+              <li><a href="#sindh">Sindh</a></li>
+              <li><a href="#kpk">KPK</a></li>
+              <li><a href="#balochistan">Balohistan</a></li>
+              <li><a href="#gilgit">Gilgit</a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="#fathers">Fathers</a></li>
+        <li>
+          <a href="">Cards</a>
+          <div class="submenu-1">
+            <ul>
+              <li class="hover-me">
+                <a href="#heroes">Heroes</a>
+                <div class="submenu-2">
+                  <ul>
+                    <li><a href="#ik"  style="font-size: 2.3vw;">Imran Khan</a></li>
+                    <li><a href="#aq" style="font-size: 2.3vw;">A.B Qadeer</a></li>
+                    <li><a href="#ae" style="font-size: 2.3vw;">A.S Edhi</a></li>
+                    <li><a href="#sa" style="font-size: 2.3vw;">S. Abbas</a></li>
+                    <li><a href="#ksk" style="font-size: 2.3vw;">K.Sher Khan</a></li>
+                  </ul>
+                </div>
+              </li>
+           
+              <li class="hover-me">
+                <a href="#elements">Elements</a>
+                <div class="submenu-2">
+                  <ul>
+                    <li><a href="#flag">Flag</a></li>
+                      <li><a href="#anthem">Anthem</a></li>
+                        <li><a href="#flower">Flower</a></li>
+                    <li><a href="#animal">Animal</a></li>
+                    <li><a href="#game">Game</a></li>
+                    <li><a href="#bird">Bird</a></li>
+                    <li><a href="#fruit">Fruit</a></li>
+                 
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+   
 
     <div class="count">
-        <h1>Countdown to 14th August 2025 </h1>
+        <h1>Countdown to 14th August 2026 </h1>
     </div>
     <div id="countdown">Loading...</div>
 
@@ -126,7 +172,7 @@
         <h1>FLAG / SYMBOL</h1>
         <img src="./Assets/images/flag.png" alt="Flag">
     </div>
-    <div class="national">
+    <div class="national" id="anthem">
         <h1>NATIONAL ANTHEM</h1>
     </div>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/igozswk9nrs?si=ZX_0wrnh1AGZn5mO"
@@ -137,33 +183,33 @@
         <h1>NATIONAL HEROES</h1>
     </div>
     <div class="main">
-        <div class="inner" >
+        <div class="inner" id="ik">
             <h1 class="punjab ">IMRAN KHAN</h1>
             <img src="./Assets/images/imran.jpeg" alt="Imran Khan">
             <h3>Founder Of SKMCH</h3>
             <a href="https://en.wikipedia.org/wiki/Imran_Khan"><button>Learn More</button></a>
         </div>
-        <div class="inner">
+        <div class="inner" id="aq">
             <h1 class="baloch">ABDUL QADEER </h1>
             <img src="./Assets/images/qadeer.jpeg" alt="ABDUL QADEER">
             <h3>Father Of PAWP</h3>
             <a href="https://en.wikipedia.org/wiki/Abdul_Qadeer_Khan"> <button>Learn More</button></a>
         </div>
-        <div class="inner">
+        <div class="inner" id="ae">
             <h1 class="kpk">A.SATTAR EDHI</h1>
             <img src="./Assets/images/edhi.jpeg" alt="A.SATTAR EDHI">
             <h3>Edhi Foundation</h3>
             <a href="https://en.wikipedia.org/wiki/Abdul_Sattar_Edhi"><button>Learn More</button></a>
         </div>
         <div class="inner">
-            <h1 class="gilgit">SOHAIL ABBAS</h1>
+            <h1 class="gilgit" id="sa">SOHAIL ABBAS</h1>
             <img src="./Assets/images/sohail.jpeg" alt="SOHAIL ABBAS">
             <h3>348 Goals </h3>
             <a href="https://en.wikipedia.org/wiki/Sohail_Abbas"><button>Learn More</button></a>
         </div>
 
 
-        <div class="inner five">
+        <div class="inner five" id="ksk">
             <h1 class="sindh">K.SHER KHAN</h1>
             <img src="./Assets/images/sher.jpeg">
             <h3> Nishan-e-Haider</h3>
@@ -174,70 +220,70 @@
         <h1>PROVINCES</h1>
     </div>
     <div class="main">
-        <div class="inner">
+        <div class="inner" id="punjab">
             <h1 class="punjab">PUNJAB</h1>
             <img src="./Assets/images/punjabi.jpeg" alt="Punjabi Culture">
             <h3>AREA : 205,344 km²</h3>
             <a href="https://en.wikipedia.org/wiki/Punjab,_Pakistan"> <button>Learn More</button></a>
         </div>
-        <div class="inner">
+        <div class="inner" id="balochistan">
             <h1 class="baloch">BALOCHISTAN</h1>
             <img src="./Assets/images/baloch.jpg" alt=" Balochi Culture">
             <h3>AREA : 347,190 km²</h3>
             <a href="https://en.wikipedia.org/wiki/Balochistan,_Pakistan"><button>Learn More</button></a>
         </div>
-        <div class="inner">
+        <div class="inner" id="kpk">
             <h1 class="kpk">KPK</h1>
             <img src="./Assets/images/pakhtun.jpg" alt="Pakhtuni Culture">
             <h3>AREA : 101,741 km²</h3>
             <a href="https://en.wikipedia.org/wiki/Khyber_Pakhtunkhwa"><button>Learn More</button></a>
         </div>
         <div class="inner">
-            <h1 class="gilgit">GILGIT</h1>
+            <h1 class="gilgit" id="gilgit">GILGIT</h1>
             <img src="./Assets/images/gilgiti.jpeg" alt="Gilgiti Culture">
             <h3>AREA : 72,971 km²</h3>
             <a href=""><button>Learn More</button></a>
         </div>
 
 
-        <div class="inner five">
+        <div class="inner five" id="sindh">
             <h1 class="sindh">SINDH</h1>
             <img src="./Assets/images/Sindhi-Traditions.jpg">
             <h3>AREA : 140,914 km²</h3>
             <a href="https://en.wikipedia.org/wiki/Sindh"><button>Learn More</button></a>
         </div>
     </div>
-    <div class="cards things">
+    <div class="cards things" id="elements">
         <h1>NATIONAL THINGS</h1>
     </div>
     <div class="main">
-        <div class="inner">
+        <div class="inner" id="flower">
             <h1>FLOWER</h1>
             <img src="./Assets/images/jasmine.jpeg" alt="Jasmine">
             <h3>JASMINE</h3>
             <a href="https://en.wikipedia.org/wiki/Jasmine"> <button>Learn More</button></a>
         </div>
-        <div class="inner">
+        <div class="inner" id="animal">
             <h1>ANIMAL</h1>
             <img src="Assets/images/markhor.jpeg" alt=" Markhor">
             <h3>MARKHOR</h3>
             <a href="https://en.wikipedia.org/wiki/Markhor"><button>Learn More</button></a>
         </div>
-        <div class="inner">
+        <div class="inner" id="game">
             <h1>GAME</h1>
             <img src="./Assets/images/hockey.jpeg" alt="Hockey">
             <h3>HOCKEY</h3>
             <a href="https://en.wikipedia.org/wiki/Hockey"> <button>Learn More</button></a>
         </div>
         <div class="inner">
-            <h1>BIRD</h1>
+            <h1>BIRD</h1 id="bird">
             <img src="./Assets/images/chakorjpeg.jpeg" alt="Chukar Partridge ( Chakor )">
             <h3>CHUKAR PARTRIDGE</h3>
             <a href="https://en.wikipedia.org/wiki/Chukar_partridge"> <button>Learn More</button></a>
         </div>
 
 
-        <div class="inner">
+        <div class="inner" id="fruit">
             <h1>FRUIT</h1>
             <img src="./Assets/images/mango.jpeg" alt="Mango">
             <h3>MANGO</h3>
@@ -257,7 +303,7 @@
 </footer>
     <script>
         const countdown = document.getElementById("countdown");
-        const eventDate = new Date("August 14, 2025 00:00:00").getTime();
+        const eventDate = new Date("August 14, 2026 00:00:00").getTime();
 
         const updateCountdown = () => {
             const now = new Date().getTime();

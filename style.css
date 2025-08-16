@@ -7,65 +7,115 @@
  background-color: #aff0c7d9;
  scroll-behavior: auto;
       color: #26864e;
-      text-align: center;
+     text-align: center;
       
     }
 
-.nav{
-    display:flex;
-   box-shadow:  20px 9px 10px 7px rgb(0 100 0 / 28%);
-    align-items: center;
- background-color: #006400;
-    height: 70px;
+
+.container{
+   background-color:#006400;
     width: 100%;
-       
+    height: 10vh;
+}
+.container ul{
+    display: inline-flex;
+    list-style: none;
+}
+.container ul li{
+    width: 15vw;
+    margin: 10px 4vw;
+    
+}
+.container ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 2em;
+
     
 }
 
+.active ,.container ul li:hover{
+    background-color: rgba(5, 116, 66, 0.989);
+  
+}
+
+.submenu-1{
+    display: none;
+   
+}
+
+.container ul li:hover .submenu-1{
+    display: block;
+    position:absolute; 
+    margin-top: 3px;
+    background-color: #006400;
+}
+.container ul li:hover .submenu-1 ul{
+    display: block;
+}
+.container ul li:hover .submenu-1 ul li{
+    border-bottom: 2px solid rgb(187, 255, 0);
+     margin: 0px 0px;
+}
+
+.container ul li:hover .submenu-1 ul li a{
+   font-size: 3vw;
+}
+
+.container ul li:hover .submenu-1 ul li:last-child{
+    border: none;
+
+}
+
+
+.submenu-2{
+    display: none;
+    
+
+}
+.hover-me:hover .submenu-2{
+    display: block;
+    background-color: #006400;
+    position: absolute;
+   
+  margin: -33px -15vw;
+}
+
+
+
 .amazingslider-wrapper{
     margin: 0px auto;
-   
-        box-shadow:0px 20px 20px 0px rgba(0, 100, 0, 0.397);
+   z-index: -10;
+        box-shadow:0px 20px 20px 0px rgba(0, 100, 0, 0.662);
 }
 
 .founders{
     margin-top: 200px;
 }
 
-.nav>img{
-    height: 80px;
-    width: auto;
-margin: 0 auto 0 10px;
-  
-}
 
-.nav>a:hover{
-    text-decoration: underline;
-}
-.nav>a{
-    text-decoration: none;
+
+.count{
+  display: inline-flex;
     font-size: 2em;
-    color: #fff;
-    margin: 0 auto;
-}
-
-
   
-
-   .count>h1 {
-        margin-top: 20px;
-      font-size: 2.5em;
-      margin-bottom: 20px;
-    }
+   
+}
+.count>h1{
+     margin: 40px auto;
+}
+   
 
     #countdown {
-      font-size: 2em;
+      font-size: 2.1emem;
       background: #fff;
       color: #014421;
       padding: 15px 25px;
-      display: inline-block;
+      display:block;
       border-radius: 10px;
-     box-shadow: 0 4px 12px rgba(0, 100, 0, 0.15);
+     box-shadow: 0 4px 12px rgba(0, 100, 0, 0.548);
+     width: fit-content;
+     margin: 0px auto;
     }
 
 iframe{
@@ -236,7 +286,27 @@ font-size: 200%;
 .footer{
     height: 80px;
 }
+.top>button{
+    width: auto;
+   padding: 5px 10px;
+}
+#countdown{
+    font-size: 1.5em;
+}
 
+   .count>h1 {
+       font-size: 1.5em;
+    }
+    .paras>h1{
+        font-size: 2em;
+
+    } 
+    .national>h1{
+        font-size: 2em;
+    }
+    .things>h1{
+        font-size: 2em;
+    }
 @media only screen and (max-width:1130px){
     .main{
     display: block;
@@ -264,32 +334,21 @@ h1,button{
 button{
     height: 1.5em;
 }
+.container{
+    height: 7vh
+}
+ .container ul li{
+   font-size: 2.5vw;
+    margin: 10px auto;
+    
+}
+}
+ 
+   
 
-.nav>a{
-font-size: 1em;
-}
-.top>button{
-    width: auto;
-   padding: 5px 10px;
-}
-#countdown{
-    font-size: 1.5em;
-}
 
-   .count>h1 {
-       font-size: 1.5em;
-    }
-    .paras>h1{
-        font-size: 2em;
 
-    } 
-    .national>h1{
-        font-size: 2em;
-    }
-    .things>h1{
-        font-size: 2em;
-    }
-}
+
 
 
 
@@ -312,6 +371,11 @@ font-size: 1.5em;
 font-size: 2em;
     }
     
+    .container ul li{
+   
+    margin: 10px 2em;
+    
+}
 }
 @media only screen and (max-width:620px) {
     .founders>h1{
@@ -325,7 +389,9 @@ font-size: 2em;
         
 font-size: 1.5em;
     }
-    
+    .count>h1 {
+        font-size: 8em;
+    }
 }
 @media only screen and (max-width:440px) {
     .founders>h1{
@@ -364,20 +430,59 @@ font-size: 70%
     border-radius: 40em;
    } 
 }
-@media only screen and (max-width:400px) 
+
+@media only screen and (max-width:752px) 
 {
-   .nav>a{
-    text-decoration: none;
-    font-size: 0.8em;
-    color: white;
-    margin: 0 auto;
+    .count>h1{
+font-size: 1.3em;
+    }
 }
 
-}
-@media only screen and (max-width:360px) 
+@media only screen and (max-width:752px) 
 {
-  .gallery{
-    display: none;
+   .count>h1 {
+font-size: 1.1em;
+    }
 }
 
+@media only screen and (max-width:560px) {
+    
+    .count>h1 {
+        font-size: 0.8em;
+    }
+}
+
+@media only screen and (max-width:560px) {
+    
+    .count>h1 {
+        font-size: 5vw;
+    }
+}
+
+@media only screen and (min-width:695px),(max-width:780px) {
+    
+    .container{
+        height: 10vh;
+    }
+}
+
+@media only screen and (min-width:560px),(max-width:695px) {
+    
+    .container{
+        height: 9vh;
+    }
+}
+
+@media only screen and (min-width:400px),(max-width:560px) {
+    
+    .container{
+        height: 8vh;
+    }
+}
+
+@media only screen and (max-width:400px) {
+    
+    .container{
+        height: 6vh;
+    }
 }
